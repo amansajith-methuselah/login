@@ -1,0 +1,6 @@
+# User-specific configuration
+appsettings.Development.json
+appsettings.Local.json
+
+# User secrets
+secrets.json
