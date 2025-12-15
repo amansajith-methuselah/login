@@ -86,12 +86,13 @@ builder.Services.AddAuthentication(options =>
     options.Scope.Add("email");
     options.Scope.Add("phone");
     options.Scope.Add("custom.profile");
+    options.Scope.Add("roles");
     options.Scope.Add("api1");
     options.Scope.Add("offline_access");
 
     options.TokenValidationParameters.NameClaimType = "name";
     options.TokenValidationParameters.RoleClaimType = "role";
-
+    options.ClaimActions.MapJsonKey("role", "role");
     options.RequireHttpsMetadata = true;
 
     // Set callback paths

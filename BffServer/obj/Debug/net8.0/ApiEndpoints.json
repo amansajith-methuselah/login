@@ -80,6 +80,38 @@
   },
   {
     "ContainingType": "BffServer.Controllers.AdminController",
+    "Method": "CreateDefaultRoles",
+    "RelativePath": "api/admin/tenants/{tenantId}/create-default-roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tenantId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BffServer.Controllers.AdminController",
+    "Method": "GetTenantRoles",
+    "RelativePath": "api/admin/tenants/{tenantId}/roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tenantId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BffServer.Controllers.AdminController",
     "Method": "GetTenantUsers",
     "RelativePath": "api/admin/tenants/{tenantId}/users",
     "HttpMethod": "GET",
@@ -110,6 +142,37 @@
       {
         "Name": "userId",
         "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BffServer.Controllers.AdminController",
+    "Method": "GetUsersWithRoles",
+    "RelativePath": "api/admin/users-with-roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BffServer.Controllers.AdminController",
+    "Method": "AssignRole",
+    "RelativePath": "api/admin/users/{userId}/assign-role",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BffServer.Controllers.AssignRoleDto",
         "IsRequired": true
       }
     ],

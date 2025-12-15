@@ -3,24 +3,92 @@ import adminService from '../../services/adminService';
 
 function TenantDetails({ tenant, onBack }) {
   const [users, setUsers] = useState([]);
+  const [roles, setRoles] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [rolesLoading, setRolesLoading] = useState(false);
 
   useEffect(() => {
-    loadUsers();
+    loadData();
   }, [tenant.tenantId]);
 
+  const loadData = async () => {
+    await Promise.all([loadUsers(), loadRoles()]);
+  };
+
   const loadUsers = async () => {
+  try {
+    setLoading(true);
+    setError(null);
+    const data = await adminService.getTenantUsers(tenant.tenantId);
+    
+    // Get roles for each user
+    const usersWithRolesData = await adminService.getUsersWithRoles();
+    
+    // ✅ Safety check: Ensure both are arrays
+    if (!Array.isArray(data)) {
+      throw new Error('Invalid user data received');
+    }
+    
+    if (!Array.isArray(usersWithRolesData)) {
+      console.warn('Invalid roles data, using empty array');
+      setUsers(data.map(user => ({ ...user, roles: [] })));
+      return;
+    }
+    
+    // Merge role data with user data
+    const enrichedUsers = data.map(user => {
+      const userWithRole = usersWithRolesData.find(u => u.id === user.id);
+      return {
+        ...user,
+        roles: userWithRole?.roles || []
+      };
+    });
+    
+    setUsers(enrichedUsers);
+  } catch (err) {
+    setError('Failed to load users');
+    console.error('Load users error:', err);
+  } finally {
+    setLoading(false);
+  }
+};
+
+  const loadRoles = async () => {
+  try {
+    const data = await adminService.getTenantRoles(tenant.tenantId);
+    console.log('Roles data received:', data); // Debug log
+    setRoles(Array.isArray(data) ? data : []);
+  } catch (err) {
+    console.error('Failed to load roles:', err);
+    setRoles([]); // Ensure it's always an array even on error
+  }
+};
+
+  const handleCreateDefaultRoles = async () => {
+    if (!window.confirm('Create default roles (Admin, User, Manager) for this tenant?')) {
+      return;
+    }
+
     try {
-      setLoading(true);
-      setError(null);
-      const data = await adminService.getTenantUsers(tenant.tenantId);
-      setUsers(data);
+      setRolesLoading(true);
+      await adminService.createDefaultRoles(tenant.tenantId);
+      alert('Default roles created successfully!');
+      await loadRoles();
     } catch (err) {
-      setError('Failed to load users');
-      console.error(err);
+      alert(`Failed to create roles: ${err.response?.data?.error || err.message}`);
     } finally {
-      setLoading(false);
+      setRolesLoading(false);
+    }
+  };
+
+  const handleRoleChange = async (userId, newRole) => {
+    try {
+      await adminService.assignRole(userId, newRole);
+      alert(`Role changed to ${newRole} successfully!`);
+      await loadUsers();
+    } catch (err) {
+      alert(`Failed to change role: ${err.response?.data?.error || err.message}`);
     }
   };
 
@@ -32,7 +100,7 @@ function TenantDetails({ tenant, onBack }) {
     try {
       await adminService.deleteUser(tenant.tenantId, userId);
       alert(`User "${username}" deleted successfully`);
-      loadUsers(); // Reload users
+      loadUsers();
     } catch (err) {
       alert(`Failed to delete user: ${err.response?.data?.error || err.message}`);
     }
@@ -86,6 +154,35 @@ function TenantDetails({ tenant, onBack }) {
         </div>
       </div>
 
+      {/* Roles Section */}
+      <div style={styles.section}>
+        <div style={styles.sectionHeader}>
+          <h2 style={styles.sectionTitle}>Roles ({roles.length})</h2>
+          <button 
+            onClick={handleCreateDefaultRoles} 
+            style={styles.createRolesButton}
+            disabled={rolesLoading}
+          >
+            {rolesLoading ? 'Creating...' : '+ Create Default Roles'}
+          </button>
+        </div>
+
+        {roles.length === 0 ? (
+          <div style={styles.emptyState}>
+            No roles found. Click "Create Default Roles" to add Admin, User, and Manager roles.
+          </div>
+        ) : (
+          <div style={styles.rolesGrid}>
+            {roles.map((role) => (
+              <div key={role.id} style={styles.roleCard}>
+                <div style={styles.roleName}>{role.name}</div>
+                <div style={styles.roleCount}>{role.userCount} users</div>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+
       {/* Users Section */}
       <div style={styles.section}>
         <div style={styles.sectionHeader}>
@@ -109,6 +206,7 @@ function TenantDetails({ tenant, onBack }) {
                   <th style={styles.th}>Username</th>
                   <th style={styles.th}>Email</th>
                   <th style={styles.th}>Phone</th>
+                  <th style={styles.th}>Role</th>
                   <th style={styles.th}>Email Verified</th>
                   <th style={styles.th}>Status</th>
                   <th style={styles.th}>Actions</th>
@@ -120,6 +218,26 @@ function TenantDetails({ tenant, onBack }) {
                     <td style={styles.td}>{user.userName}</td>
                     <td style={styles.td}>{user.email}</td>
                     <td style={styles.td}>{user.phoneNumber || '-'}</td>
+                    <td style={styles.td}>
+                      {roles.length > 0 ? (
+                        <select
+                          value={user.roles[0] || ''}
+                          onChange={(e) => handleRoleChange(user.id, e.target.value)}
+                          style={styles.roleSelect}
+                        >
+                          <option value="">No Role</option>
+                          {roles.map((role) => (
+                            <option key={role.id} value={role.name}>
+                              {role.name}
+                            </option>
+                          ))}
+                        </select>
+                      ) : (
+                        <span style={styles.noRoleText}>
+                          {user.roles[0] || 'No Role'}
+                        </span>
+                      )}
+                    </td>
                     <td style={styles.td}>
                       <span style={user.emailConfirmed ? styles.badgeYes : styles.badgeNo}>
                         {user.emailConfirmed ? 'Yes' : 'No'}
@@ -173,7 +291,17 @@ const styles = {
     fontSize: '20px',
     fontWeight: 'bold',
     color: '#333',
-    marginBottom: '20px',
+    margin: 0,
+  },
+  createRolesButton: {
+    padding: '10px 20px',
+    backgroundColor: '#28a745',
+    color: 'white',
+    border: 'none',
+    borderRadius: '5px',
+    cursor: 'pointer',
+    fontSize: '14px',
+    fontWeight: 'bold',
   },
   infoGrid: {
     display: 'grid',
@@ -203,6 +331,28 @@ const styles = {
     height: '20px',
     borderRadius: '4px',
     border: '1px solid #dee2e6',
+  },
+  rolesGrid: {
+    display: 'grid',
+    gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))',
+    gap: '15px',
+  },
+  roleCard: {
+    padding: '15px',
+    backgroundColor: '#f8f9fa',
+    borderRadius: '8px',
+    border: '2px solid #dee2e6',
+    textAlign: 'center',
+  },
+  roleName: {
+    fontSize: '16px',
+    fontWeight: 'bold',
+    color: '#333',
+    marginBottom: '5px',
+  },
+  roleCount: {
+    fontSize: '14px',
+    color: '#6c757d',
   },
   loading: {
     textAlign: 'center',
@@ -241,6 +391,17 @@ const styles = {
   },
   td: {
     padding: '12px',
+  },
+  roleSelect: {
+    padding: '6px 10px',
+    borderRadius: '4px',
+    border: '1px solid #ced4da',
+    fontSize: '14px',
+    cursor: 'pointer',
+  },
+  noRoleText: {
+    color: '#6c757d',
+    fontStyle: 'italic',
   },
   badgeShared: {
     padding: '4px 8px',

@@ -5,18 +5,25 @@ namespace IdentityServer;
 public static class Config
 {
     public static IEnumerable<IdentityResource> IdentityResources =>
-        new IdentityResource[]
-        {
-            new IdentityResources.OpenId(),
-            new IdentityResources.Profile(),
-            new IdentityResources.Email(),
-            new IdentityResources.Phone(),
-            // Custom identity resource for additional claims
-            new IdentityResource(
-                name: "custom.profile",
-                userClaims: new[] { "country", "birthdate" },
-                displayName: "Custom Profile Information")
-        };
+    new IdentityResource[]
+    {
+        new IdentityResources.OpenId(),
+        new IdentityResources.Profile(),
+        new IdentityResources.Email(),
+        new IdentityResources.Phone(),
+        
+        // ✅ ADD THIS - Roles identity resource
+        new IdentityResource(
+            name: "roles",
+            userClaims: new[] { "role" },
+            displayName: "User Roles"),
+        
+        // Custom identity resource for additional claims
+        new IdentityResource(
+            name: "custom.profile",
+            userClaims: new[] { "country", "birthdate", "tenant_id" },  // ✅ Added tenant_id
+            displayName: "Custom Profile Information")
+    };
 
     public static IEnumerable<ApiScope> ApiScopes =>
         new ApiScope[]
@@ -45,32 +52,29 @@ public static class Config
             },
             // BFF client
 // BFF client
+// BFF client
 new Client
 {
     ClientId = "bff-client",
     ClientName = "BFF Client",
     ClientSecrets = { new Secret("secret".Sha256()) },
-
     AllowedGrantTypes = GrantTypes.Code,
-
     RedirectUris = { "https://localhost:5001/signin-oidc" },
     FrontChannelLogoutUri = "https://localhost:5001/signout-oidc",
     PostLogoutRedirectUris = {
         "https://localhost:5001/signout-callback-oidc",
         "https://localhost:3000"
     },
-
     AllowedScopes = {
         "openid",
         "profile",
         "email",
         "phone",
         "custom.profile",
+        "roles",  // ✅ ADD THIS
         "api1"
     },
-
     AllowOfflineAccess = true,
-
     RequirePkce = true,
     AllowPlainTextPkce = false,
     

@@ -104,7 +104,7 @@ builder.Services.ConfigureApplicationCookie(options =>
 });
 
 // Add ASP.NET Core Identity
-builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
+builder.Services.AddIdentity<ApplicationUser, ApplicationRole>(options =>
 {
     // Password settings
     options.Password.RequireDigit = true;
@@ -125,6 +125,7 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
     .AddDefaultTokenProviders();
 
 // Add IdentityServer
+// Add IdentityServer
 builder.Services.AddIdentityServer(options =>
 {
     options.IssuerUri = null;
@@ -141,13 +142,13 @@ builder.Services.AddIdentityServer(options =>
         options.ConfigureDbContext = b => b.UseSqlServer(connectionString,
             sql => sql.MigrationsAssembly(typeof(Program).Assembly.FullName));
     })
-.AddOperationalStore(options =>
-{
-    options.ConfigureDbContext = b => b.UseSqlServer(connectionString,
-        sql => sql.MigrationsAssembly(typeof(Program).Assembly.FullName));
-})
-    .AddAspNetIdentity<ApplicationUser>();
-
+    .AddOperationalStore(options =>
+    {
+        options.ConfigureDbContext = b => b.UseSqlServer(connectionString,
+            sql => sql.MigrationsAssembly(typeof(Program).Assembly.FullName));
+    })
+    .AddAspNetIdentity<ApplicationUser>()
+    .AddProfileService<CustomProfileService>();  
 //Register services
 builder.Services.AddScoped<ITenantService, TenantService>();
 builder.Services.AddScoped<IDatabaseProvisioningService, DatabaseProvisioningService>();

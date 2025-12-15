@@ -76,6 +76,49 @@ const adminService = {
       console.error('Error deleting user:', error);
       throw error;
     }
+  },
+
+  // ✅ NEW: Role Management
+  async getUsersWithRoles() {
+    try {
+      const response = await axios.get(`${API_BASE_URL}/api/admin/users-with-roles`);
+      return response.data;
+    } catch (error) {
+      console.error('Error fetching users with roles:', error);
+      throw error;
+    }
+  },
+
+  async getTenantRoles(tenantId) {
+    try {
+      const response = await axios.get(`${API_BASE_URL}/api/admin/tenants/${tenantId}/roles`);
+      return response.data;
+    } catch (error) {
+      console.error('Error fetching tenant roles:', error);
+      throw error;
+    }
+  },
+
+  async assignRole(userId, roleName) {
+    try {
+      const response = await axios.post(`${API_BASE_URL}/api/admin/users/${userId}/assign-role`, {
+        roleName
+      });
+      return response.data;
+    } catch (error) {
+      console.error('Error assigning role:', error);
+      throw error;
+    }
+  },
+
+  async createDefaultRoles(tenantId) {
+    try {
+      const response = await axios.post(`${API_BASE_URL}/api/admin/tenants/${tenantId}/create-default-roles`);
+      return response.data;
+    } catch (error) {
+      console.error('Error creating default roles:', error);
+      throw error;
+    }
   }
 };
 

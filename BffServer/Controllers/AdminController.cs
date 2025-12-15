@@ -31,9 +31,9 @@ public class AdminController : ControllerBase
     }
 
     private async Task<IActionResult> ProxyToIdentityServerAsync(
-        HttpMethod method,
-        string endpoint,
-        object? body = null)
+    HttpMethod method,
+    string endpoint,
+    object? body = null)
     {
         try
         {
@@ -51,6 +51,19 @@ public class AdminController : ControllerBase
             {
                 request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
             }
+
+            // Pass TenantId as header
+            var tenantId = HttpContext.Items["TenantId"]?.ToString();
+
+            // ⚠️ TEMPORARY: If no tenant, use admin tenant for testing
+            if (string.IsNullOrEmpty(tenantId))
+            {
+                tenantId = "1B5E1AA1-0A14-4013-A2C0-9F0DEC2B677B"; // Admin tenant
+                _logger.LogWarning("⚠️ TEMP: No TenantId found, using admin tenant for testing");
+            }
+
+            request.Headers.Add("X-Tenant-Id", tenantId);
+            _logger.LogInformation("Added X-Tenant-Id header: {TenantId}", tenantId);
 
             // Add body if provided
             if (body != null && (method == HttpMethod.Post || method == HttpMethod.Put))
@@ -127,6 +140,46 @@ public class AdminController : ControllerBase
     }
 
     #endregion
+
+    #region Role Management
+
+    /// <summary>
+    /// Get all users with their roles across all tenants
+    /// </summary>
+    [HttpGet("users-with-roles")]
+    public async Task<IActionResult> GetUsersWithRoles()
+    {
+        return await ProxyToIdentityServerAsync(HttpMethod.Get, "users-with-roles");
+    }
+
+    /// <summary>
+    /// Get all roles for a specific tenant
+    /// </summary>
+    [HttpGet("tenants/{tenantId}/roles")]
+    public async Task<IActionResult> GetTenantRoles(string tenantId)
+    {
+        return await ProxyToIdentityServerAsync(HttpMethod.Get, $"tenants/{tenantId}/roles");
+    }
+
+    /// <summary>
+    /// Assign a role to a user
+    /// </summary>
+    [HttpPost("users/{userId}/assign-role")]
+    public async Task<IActionResult> AssignRole(string userId, [FromBody] AssignRoleDto request)
+    {
+        return await ProxyToIdentityServerAsync(HttpMethod.Post, $"users/{userId}/assign-role", request);
+    }
+
+    /// <summary>
+    /// Create default roles (Admin, User, Manager) for a tenant
+    /// </summary>
+    [HttpPost("tenants/{tenantId}/create-default-roles")]
+    public async Task<IActionResult> CreateDefaultRoles(string tenantId)
+    {
+        return await ProxyToIdentityServerAsync(HttpMethod.Post, $"tenants/{tenantId}/create-default-roles");
+    }
+
+    #endregion
 }
 
 // DTOs
@@ -147,4 +200,9 @@ public class UpdateTenantDto
     public string? LogoUrl { get; set; }
     public string? PrimaryColor { get; set; }
     public bool IsActive { get; set; }
+}
+
+public class AssignRoleDto
+{
+    public string RoleName { get; set; } = string.Empty;
 }

@@ -3,6 +3,50 @@
   "WorkspaceRootPath": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\bffserver.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\bffserver.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\services\\customprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\services\\customprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\data\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\migrations\\20251105055541_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\migrations\\20251105055541_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,88 +55,8 @@
       "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\models\\accountviewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\models\\accountviewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\clientapp\\clientapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\clientapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\bffserver.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\bffserver.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\views\\account\\registersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\views\\account\\registersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\clientapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\bffserver\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6EDF450F-B21D-4DC7-9105-965A956E4599}|BffServer\\BffServer.csproj|solutionrelative:bffserver\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\clientapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7347F709-DCE3-4D86-8E97-49187F7E91CD}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\data\\migrations\\identityserver\\persistedgrantdb\\20251118033844_initialidentityserverpersistedgrantdbmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\identityserver\\persistedgrantdb\\20251118033844_initialidentityserverpersistedgrantdbmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\users\\anu jayaram\\desktop\\demo1\\identityserver\\data\\migrations\\identityserver\\configurationdb\\20251118033835_initialidentityserverconfigurationdbmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\identityserver\\configurationdb\\20251118033835_initialidentityserverconfigurationdbmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -107,92 +71,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20251105055541_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
-              "RelativeToolTip": "IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCIAAABoAAAAAAAAAA==",
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Controllers\\AdminController.cs*",
+              "RelativeToolTip": "IdentityServer\\Controllers\\AdminController.cs*",
+              "ViewState": "AgIAAOYBAAAAAAAAAAAAAPgBAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T03:46:13.118Z",
+              "WhenOpened": "2025-12-11T05:33:24.413Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "BffServer\\Models\\ErrorViewModel.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "BffServer\\Models\\ErrorViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T06:10:19.509Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RegisterViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Models\\AccountViewModels\\RegisterViewModel.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Models\\AccountViewModels\\RegisterViewModel.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Models\\AccountViewModels\\RegisterViewModel.cs",
-              "RelativeToolTip": "IdentityServer\\Models\\AccountViewModels\\RegisterViewModel.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAQwC4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T05:51:14.79Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "20251118033835_InitialIdentityServerConfigurationDbMigration.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\Migrations\\IdentityServer\\ConfigurationDb\\20251118033835_InitialIdentityServerConfigurationDbMigration.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\IdentityServer\\ConfigurationDb\\20251118033835_InitialIdentityServerConfigurationDbMigration.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\Migrations\\IdentityServer\\ConfigurationDb\\20251118033835_InitialIdentityServerConfigurationDbMigration.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\IdentityServer\\ConfigurationDb\\20251118033835_InitialIdentityServerConfigurationDbMigration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T03:38:35.348Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "20251118033844_InitialIdentityServerPersistedGrantDbMigration.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\Migrations\\IdentityServer\\PersistedGrantDb\\20251118033844_InitialIdentityServerPersistedGrantDbMigration.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\IdentityServer\\PersistedGrantDb\\20251118033844_InitialIdentityServerPersistedGrantDbMigration.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\Migrations\\IdentityServer\\PersistedGrantDb\\20251118033844_InitialIdentityServerPersistedGrantDbMigration.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\IdentityServer\\PersistedGrantDb\\20251118033844_InitialIdentityServerPersistedGrantDbMigration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T03:38:44.958Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ApplicationDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "RelativeToolTip": "IdentityServer\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T03:30:57.23Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ClientApp.csproj",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\ClientApp.csproj",
-              "RelativeDocumentMoniker": "ClientApp\\ClientApp.csproj",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\ClientApp.csproj",
-              "RelativeToolTip": "ClientApp\\ClientApp.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-05T06:29:23.084Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "BffServer.http",
               "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\BffServer.http",
               "RelativeDocumentMoniker": "BffServer\\BffServer.http",
@@ -200,179 +91,144 @@
               "RelativeToolTip": "BffServer\\BffServer.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-11-06T06:42:01.44Z"
+              "WhenOpened": "2025-12-11T05:23:02.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Controllers\\ApiController.cs",
+              "RelativeDocumentMoniker": "BffServer\\Controllers\\ApiController.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Controllers\\ApiController.cs",
+              "RelativeToolTip": "BffServer\\Controllers\\ApiController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:19:56.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "BffServer\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "BffServer\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:19:31.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Program.cs",
+              "RelativeDocumentMoniker": "BffServer\\Program.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Program.cs",
+              "RelativeToolTip": "BffServer\\Program.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAAAG8BAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:02:48.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Config.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Config.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Config.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Config.cs",
+              "RelativeToolTip": "IdentityServer\\Config.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:42:59.728Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Profile.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Account\\Profile.cshtml",
-              "RelativeDocumentMoniker": "BffServer\\Views\\Account\\Profile.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Account\\Profile.cshtml",
-              "RelativeToolTip": "BffServer\\Views\\Account\\Profile.cshtml",
-              "ViewState": "AgIAABcAAAAAAAAAAAAQwDAAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:14:53.674Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "BffServer\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "BffServer\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAQwEEAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:11:52.801Z"
+              "Title": "CustomProfileService.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Services\\CustomProfileService.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Services\\CustomProfileService.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Services\\CustomProfileService.cs",
+              "RelativeToolTip": "IdentityServer\\Services\\CustomProfileService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwDkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:38:31.964Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "BffServer\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "BffServer\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAADkAAAAAAAAAAAAQwFIAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:12:02.916Z"
+              "Title": "ApplicationRole.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\ApplicationRole.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationRole.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\ApplicationRole.cs",
+              "RelativeToolTip": "IdentityServer\\Data\\ApplicationRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:52:16.224Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "BffServer\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "BffServer\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:12:14.034Z"
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "IdentityServer\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:10:02.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\SeedData.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\SeedData.cs",
+              "RelativeToolTip": "IdentityServer\\SeedData.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwEgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:56:56.169Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "AccessDenied.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Account\\AccessDenied.cshtml",
-              "RelativeDocumentMoniker": "BffServer\\Views\\Account\\AccessDenied.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Views\\Account\\AccessDenied.cshtml",
-              "RelativeToolTip": "BffServer\\Views\\Account\\AccessDenied.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:11:45.303Z"
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Program.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Program.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Program.cs",
+              "RelativeToolTip": "IdentityServer\\Program.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAAALsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:52:58.721Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "BffServer\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "BffServer\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCYAAAABAAAAAAAAAA==",
+              "Title": "20251105055541_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
+              "RelativeToolTip": "IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T06:06:26.498Z"
+              "WhenOpened": "2025-12-03T03:46:13.118Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "UserViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Models\\UserViewModel.cs",
-              "RelativeDocumentMoniker": "BffServer\\Models\\UserViewModel.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Models\\UserViewModel.cs",
-              "RelativeToolTip": "BffServer\\Models\\UserViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "BffServer\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "BffServer\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T06:10:07.337Z"
+              "WhenOpened": "2025-11-06T06:10:19.509Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeDocumentMoniker": "IdentityServer\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeToolTip": "IdentityServer\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:03:59.368Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "IdentityServer\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "IdentityServer\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:00:48.134Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AccessDenied.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Account\\AccessDenied.cshtml",
-              "RelativeDocumentMoniker": "IdentityServer\\Views\\Account\\AccessDenied.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Account\\AccessDenied.cshtml",
-              "RelativeToolTip": "IdentityServer\\Views\\Account\\AccessDenied.cshtml",
-              "ViewState": "AgIAACkAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T06:00:13.951Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "RegisterSuccess.cshtml",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Account\\RegisterSuccess.cshtml",
-              "RelativeDocumentMoniker": "IdentityServer\\Views\\Account\\RegisterSuccess.cshtml",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\IdentityServer\\Views\\Account\\RegisterSuccess.cshtml",
-              "RelativeToolTip": "IdentityServer\\Views\\Account\\RegisterSuccess.cshtml",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAQwEsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T05:59:42.708Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "ClientApp\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "ClientApp\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T06:32:37.66Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "index.html",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\wwwroot\\index.html",
-              "RelativeDocumentMoniker": "BffServer\\wwwroot\\index.html",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\wwwroot\\index.html",
-              "RelativeToolTip": "BffServer\\wwwroot\\index.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-11-05T09:39:46.043Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "ClientApp\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\Properties\\launchSettings.json",
-              "RelativeToolTip": "ClientApp\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-05T06:31:01.7Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\ClientApp\\Program.cs",
               "RelativeDocumentMoniker": "ClientApp\\Program.cs",

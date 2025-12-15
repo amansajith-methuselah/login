@@ -28,8 +28,8 @@ public class SeedData
             // Seed IdentityServer Configuration
             await SeedIdentityServerConfiguration(configContext);
 
-            // Seed Users
-            await SeedUsers(scope);
+            // Seed Roles and Users
+            await SeedRolesAndUsers(scope, context);
         }
     }
 
@@ -66,34 +66,128 @@ public class SeedData
         }
     }
 
-    private static async Task SeedUsers(IServiceScope scope)
+    private static async Task SeedRolesAndUsers(IServiceScope scope, ApplicationDbContext context)
     {
         var userMgr = scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
 
-        var alice = await userMgr.FindByNameAsync("alice");
-        if (alice == null)
+        //  Get existing tenants from database (ignore query filters for seeding)
+        var tenants = await context.Tenants
+            .IgnoreQueryFilters()
+            .Select(t => new { t.Id, t.Name, t.Domain })
+            .ToListAsync();
+
+        if (tenants.Count == 0)
         {
-            alice = new ApplicationUser
+            Console.WriteLine("⚠️ No tenants found in database. Skipping user/role seeding.");
+            return;
+        }
+
+        // Define roles to create
+        string[] roleNames = ["Admin", "Manager", "User"];
+
+        foreach (var tenant in tenants)
+        {
+            string tenantId = tenant.Id.ToString();
+            Console.WriteLine($"🔧 Seeding roles and users for tenant: {tenant.Name} (ID: {tenantId})");
+
+            // Create roles for this tenant
+            foreach (var roleName in roleNames)
             {
-                UserName = "alice",
-                Email = "alice@email.com",
-                EmailConfirmed = true,
-            };
-            var result = await userMgr.CreateAsync(alice, "Pass123$");
-            if (!result.Succeeded)
-            {
-                throw new Exception(result.Errors.First().Description);
+                var roleExists = await context.Roles
+                    .IgnoreQueryFilters()
+                    .AnyAsync(r => r.Name == roleName && r.TenantId == tenantId);
+
+                if (!roleExists)
+                {
+                    var role = new ApplicationRole
+                    {
+                        Name = roleName,
+                        NormalizedName = roleName.ToUpper(),  //  Set normalized name
+                        TenantId = tenantId
+                    };
+
+                    await context.Roles.AddAsync(role);
+                    await context.SaveChangesAsync();
+
+                    Console.WriteLine($"   ✅ Created role: {roleName} for tenant {tenant.Name}");
+                }
+                else
+                {
+                    Console.WriteLine($"   ⏭️  Role {roleName} already exists for tenant {tenant.Name}");
+                }
             }
 
-            result = await userMgr.AddClaimsAsync(alice, new Claim[]{
-                new Claim("name", "Alice Smith"),
-                new Claim("given_name", "Alice"),
-                new Claim("family_name", "Smith"),
-            });
+            //  Create test users for this tenant
+            await CreateUserWithRole(userMgr, context, $"admin-{tenantId}@example.com", "Admin User", "Pass123$", tenantId, "Admin");
+            await CreateUserWithRole(userMgr, context, $"manager-{tenantId}@example.com", "Manager User", "Pass123$", tenantId, "Manager");
+            await CreateUserWithRole(userMgr, context, $"user-{tenantId}@example.com", "Regular User", "Pass123$", tenantId, "User");
+        }
+    }
+
+    private static async Task CreateUserWithRole(
+        UserManager<ApplicationUser> userMgr,
+        ApplicationDbContext context,  //  Added context parameter
+        string email,
+        string fullName,
+        string password,
+        string tenantId,
+        string roleName)
+    {
+        var existingUser = await userMgr.Users
+            .IgnoreQueryFilters()
+            .FirstOrDefaultAsync(u => u.Email == email && u.TenantId == tenantId);
+
+        if (existingUser == null)
+        {
+            var user = new ApplicationUser
+            {
+                UserName = email,
+                Email = email,
+                EmailConfirmed = true,
+                TenantId = tenantId
+            };
+
+            var result = await userMgr.CreateAsync(user, password);
             if (!result.Succeeded)
             {
-                throw new Exception(result.Errors.First().Description);
+                Console.WriteLine($"   ❌ Failed to create user {email}: {result.Errors.First().Description}");
+                return;
             }
+
+            // Add claims
+            await userMgr.AddClaimsAsync(user, [
+                new Claim("name", fullName),
+            new Claim("email", email),
+            new Claim("tenant_id", tenantId)
+            ]);
+
+            // FIX: Find the role for this specific tenant
+            var role = await context.Roles
+                .IgnoreQueryFilters()
+                .FirstOrDefaultAsync(r => r.Name == roleName && r.TenantId == tenantId);
+
+            if (role != null)
+            {
+                // Add role directly to AspNetUserRoles table
+                var userRole = new IdentityUserRole<string>
+                {
+                    UserId = user.Id,
+                    RoleId = role.Id
+                };
+
+                await context.UserRoles.AddAsync(userRole);
+                await context.SaveChangesAsync();
+
+                Console.WriteLine($"   ✅ Created user: {email} with role {roleName}");
+            }
+            else
+            {
+                Console.WriteLine($"   ❌ Role {roleName} not found for tenant {tenantId}");
+            }
+        }
+        else
+        {
+            Console.WriteLine($"   ⏭️  User {email} already exists");
         }
     }
 }

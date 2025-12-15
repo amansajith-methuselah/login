@@ -310,10 +310,10 @@ C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebasse
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\Identity.FDBE6C83.Up2Date
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\IdentityServer.dll
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\refint\IdentityServer.dll
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\IdentityServer.pdb
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\IdentityServer.genruntimeconfig.cache
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\ref\IdentityServer.dll
+C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
