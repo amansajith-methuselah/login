@@ -112,6 +112,27 @@
   },
   {
     "ContainingType": "BffServer.Controllers.AdminController",
+    "Method": "CreateCustomRole",
+    "RelativePath": "api/admin/tenants/{tenantId}/roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tenantId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BffServer.Controllers.CreateRoleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BffServer.Controllers.AdminController",
     "Method": "GetTenantUsers",
     "RelativePath": "api/admin/tenants/{tenantId}/users",
     "HttpMethod": "GET",

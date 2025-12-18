@@ -17,53 +17,53 @@ function TenantDetails({ tenant, onBack }) {
   };
 
   const loadUsers = async () => {
-  try {
-    setLoading(true);
-    setError(null);
-    const data = await adminService.getTenantUsers(tenant.tenantId);
-    
-    // Get roles for each user
-    const usersWithRolesData = await adminService.getUsersWithRoles();
-    
-    // ✅ Safety check: Ensure both are arrays
-    if (!Array.isArray(data)) {
-      throw new Error('Invalid user data received');
+    try {
+      setLoading(true);
+      setError(null);
+      const data = await adminService.getTenantUsers(tenant.tenantId);
+      
+      // Get roles for each user
+      const usersWithRolesData = await adminService.getUsersWithRoles();
+      
+      // ✅ Safety check: Ensure both are arrays
+      if (!Array.isArray(data)) {
+        throw new Error('Invalid user data received');
+      }
+      
+      if (!Array.isArray(usersWithRolesData)) {
+        console.warn('Invalid roles data, using empty array');
+        setUsers(data.map(user => ({ ...user, roles: [] })));
+        return;
+      }
+      
+      // Merge role data with user data
+      const enrichedUsers = data.map(user => {
+        const userWithRole = usersWithRolesData.find(u => u.id === user.id);
+        return {
+          ...user,
+          roles: userWithRole?.roles || []
+        };
+      });
+      
+      setUsers(enrichedUsers);
+    } catch (err) {
+      setError('Failed to load users');
+      console.error('Load users error:', err);
+    } finally {
+      setLoading(false);
     }
-    
-    if (!Array.isArray(usersWithRolesData)) {
-      console.warn('Invalid roles data, using empty array');
-      setUsers(data.map(user => ({ ...user, roles: [] })));
-      return;
-    }
-    
-    // Merge role data with user data
-    const enrichedUsers = data.map(user => {
-      const userWithRole = usersWithRolesData.find(u => u.id === user.id);
-      return {
-        ...user,
-        roles: userWithRole?.roles || []
-      };
-    });
-    
-    setUsers(enrichedUsers);
-  } catch (err) {
-    setError('Failed to load users');
-    console.error('Load users error:', err);
-  } finally {
-    setLoading(false);
-  }
-};
+  };
 
   const loadRoles = async () => {
-  try {
-    const data = await adminService.getTenantRoles(tenant.tenantId);
-    console.log('Roles data received:', data); // Debug log
-    setRoles(Array.isArray(data) ? data : []);
-  } catch (err) {
-    console.error('Failed to load roles:', err);
-    setRoles([]); // Ensure it's always an array even on error
-  }
-};
+    try {
+      const data = await adminService.getTenantRoles(tenant.tenantId);
+      console.log('Roles data received:', data);
+      setRoles(Array.isArray(data) ? data : []);
+    } catch (err) {
+      console.error('Failed to load roles:', err);
+      setRoles([]);
+    }
+  };
 
   const handleCreateDefaultRoles = async () => {
     if (!window.confirm('Create default roles (Admin, User, Manager) for this tenant?')) {
@@ -77,6 +77,31 @@ function TenantDetails({ tenant, onBack }) {
       await loadRoles();
     } catch (err) {
       alert(`Failed to create roles: ${err.response?.data?.error || err.message}`);
+    } finally {
+      setRolesLoading(false);
+    }
+  };
+
+  const handleCreateCustomRole = async () => {
+    const roleName = prompt('Enter custom role name:');
+    
+    if (!roleName) {
+      return; // User cancelled
+    }
+
+    // Validate role name
+    if (roleName.length < 2 || roleName.length > 50) {
+      alert('Role name must be between 2 and 50 characters');
+      return;
+    }
+
+    try {
+      setRolesLoading(true);
+      await adminService.createCustomRole(tenant.tenantId, roleName);
+      alert(`Role "${roleName}" created successfully!`);
+      await loadRoles();
+    } catch (err) {
+      alert(`Failed to create role: ${err.response?.data?.error || err.message}`);
     } finally {
       setRolesLoading(false);
     }
@@ -158,13 +183,22 @@ function TenantDetails({ tenant, onBack }) {
       <div style={styles.section}>
         <div style={styles.sectionHeader}>
           <h2 style={styles.sectionTitle}>Roles ({roles.length})</h2>
-          <button 
-            onClick={handleCreateDefaultRoles} 
-            style={styles.createRolesButton}
-            disabled={rolesLoading}
-          >
-            {rolesLoading ? 'Creating...' : '+ Create Default Roles'}
-          </button>
+          <div style={styles.buttonGroup}>
+            <button 
+              onClick={handleCreateDefaultRoles} 
+              style={styles.createRolesButton}
+              disabled={rolesLoading}
+            >
+              {rolesLoading ? 'Creating...' : '+ Create Default Roles'}
+            </button>
+            <button 
+              onClick={handleCreateCustomRole} 
+              style={styles.createCustomRoleButton}
+              disabled={rolesLoading}
+            >
+              + Create Custom Role
+            </button>
+          </div>
         </div>
 
         {roles.length === 0 ? (
@@ -293,9 +327,23 @@ const styles = {
     color: '#333',
     margin: 0,
   },
+  buttonGroup: {
+    display: 'flex',
+    gap: '10px',
+  },
   createRolesButton: {
     padding: '10px 20px',
     backgroundColor: '#28a745',
+    color: 'white',
+    border: 'none',
+    borderRadius: '5px',
+    cursor: 'pointer',
+    fontSize: '14px',
+    fontWeight: 'bold',
+  },
+  createCustomRoleButton: {
+    padding: '10px 20px',
+    backgroundColor: '#007bff',
     color: 'white',
     border: 'none',
     borderRadius: '5px',

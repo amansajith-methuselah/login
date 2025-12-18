@@ -564,11 +564,81 @@ public class AdminController : ControllerBase
         }
     }
 
+    [HttpPost("tenants/{tenantId}/roles")]
+    public async Task<IActionResult> CreateCustomRole(string tenantId, [FromBody] CreateRoleRequest request)
+    {
+        try
+        {
+            _logger.LogInformation("CreateCustomRole called for tenant {TenantId}, role {RoleName}", tenantId, request?.RoleName);
+
+            if (!IsAdminTenant())
+            {
+                _logger.LogWarning("Unauthorized attempt to create custom role");
+                return Forbid();
+            }
+
+            if (request == null || string.IsNullOrEmpty(request.RoleName))
+            {
+                return BadRequest(new { error = "RoleName is required" });
+            }
+
+            // Validate role name
+            if (request.RoleName.Length < 2 || request.RoleName.Length > 50)
+            {
+                return BadRequest(new { error = "Role name must be between 2 and 50 characters" });
+            }
+
+            // Check if role already exists for this tenant
+            var roleExists = await _context.Roles
+                .AnyAsync(r => r.Name == request.RoleName && r.TenantId == tenantId);
+
+            if (roleExists)
+            {
+                return BadRequest(new { error = $"Role '{request.RoleName}' already exists in this tenant" });
+            }
+
+            // Create the role
+            var role = new ApplicationRole
+            {
+                Id = Guid.NewGuid().ToString(),
+                Name = request.RoleName,
+                NormalizedName = request.RoleName.ToUpper(),
+                TenantId = tenantId,
+                ConcurrencyStamp = Guid.NewGuid().ToString()
+            };
+
+            _context.Roles.Add(role);
+            await _context.SaveChangesAsync();
+
+            _logger.LogInformation("Created custom role {RoleName} for tenant {TenantId}", request.RoleName, tenantId);
+
+            return Ok(new
+            {
+                message = $"Role '{request.RoleName}' created successfully",
+                role = new
+                {
+                    role.Id,
+                    role.Name,
+                    UserCount = 0
+                }
+            });
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "Error creating custom role: {Message}", ex.Message);
+            return StatusCode(500, new { error = ex.Message });
+        }
+    }
+
     #endregion
 }
 
 // Request DTOs
 public class AssignRoleRequest
+{
+    public string RoleName { get; set; } = string.Empty;
+}
+public class CreateRoleRequest
 {
     public string RoleName { get; set; } = string.Empty;
 }

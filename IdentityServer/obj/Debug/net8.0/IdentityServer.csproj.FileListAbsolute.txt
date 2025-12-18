@@ -317,3 +317,4 @@ C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\IdentityServe
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\IdentityServer.genruntimeconfig.cache
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\ref\IdentityServer.dll
 C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Anu Jayaram\Desktop\demo1\IdentityServer\obj\Debug\net8.0\IdentityServer.sourcelink.json

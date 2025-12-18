@@ -119,7 +119,19 @@ const adminService = {
       console.error('Error creating default roles:', error);
       throw error;
     }
+  },
+
+  async createCustomRole(tenantId, roleName) {
+  try {
+    const response = await axios.post(`${API_BASE_URL}/api/admin/tenants/${tenantId}/roles`, {
+      roleName
+    });
+    return response.data;
+  } catch (error) {
+    console.error('Error creating custom role:', error);
+    throw error;
   }
+}
 };
 
 export default adminService;

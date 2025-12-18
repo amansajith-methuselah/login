@@ -210,7 +210,7 @@ public class TenantManagementService : ITenantManagementService
             });
 
             // Add scopes
-            var scopes = new[] { "openid", "profile", "email", "phone", "custom.profile", "api1", "offline_access" };
+            var scopes = new[] { "openid", "profile", "email", "phone", "custom.profile","roles", "api1", "offline_access" };
             foreach (var scope in scopes)
             {
                 _configContext.Set<ClientScope>().Add(new ClientScope

@@ -183,3 +183,4 @@ C:\Users\Anu Jayaram\Desktop\demo1\BffServer\obj\Debug\net8.0\refint\BffServer.d
 C:\Users\Anu Jayaram\Desktop\demo1\BffServer\obj\Debug\net8.0\BffServer.pdb
 C:\Users\Anu Jayaram\Desktop\demo1\BffServer\obj\Debug\net8.0\BffServer.genruntimeconfig.cache
 C:\Users\Anu Jayaram\Desktop\demo1\BffServer\obj\Debug\net8.0\ref\BffServer.dll
+C:\Users\Anu Jayaram\Desktop\demo1\BffServer\obj\Debug\net8.0\BffServer.sourcelink.json
