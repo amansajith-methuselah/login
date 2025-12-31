@@ -181,3 +181,5 @@ ClientApp/build/
 
 # Local development databases
 localdb/
+
+.vs/
