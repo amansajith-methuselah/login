@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\project\\du\\duendeidentityserver\\identityserver\\identityserver\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|c:\\project\\du\\duendeidentityserver\\identityserver\\identityserver\\migrations\\20251118095710_addtenantidtousers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7311F7CD-406E-45F8-86BE-2796DDB0B358}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\migrations\\20251118095710_addtenantidtousers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -147,19 +151,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\.gitignore",
+              "RelativeDocumentMoniker": "IdentityServer\\.gitignore",
+              "ToolTip": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\.gitignore",
+              "RelativeToolTip": "IdentityServer\\.gitignore",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAgwLYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-31T07:05:54.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "20251118095710_AddTenantIdToUsers.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Migrations\\20251118095710_AddTenantIdToUsers.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Migrations\\20251118095710_AddTenantIdToUsers.cs",
               "ToolTip": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Migrations\\20251118095710_AddTenantIdToUsers.cs",
               "RelativeToolTip": "IdentityServer\\Migrations\\20251118095710_AddTenantIdToUsers.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAuwCUAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-31T06:49:48.384Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ApplicationDbContextFactory.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Data\\ApplicationDbContextFactory.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationDbContextFactory.cs",
@@ -167,12 +184,11 @@
               "RelativeToolTip": "IdentityServer\\Data\\ApplicationDbContextFactory.cs",
               "ViewState": "AgIAADgAAAAAAAAAAAAYwEwAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T07:30:29.494Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T07:30:29.494Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ApplicationRole.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Data\\ApplicationRole.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationRole.cs",
@@ -180,12 +196,11 @@
               "RelativeToolTip": "IdentityServer\\Data\\ApplicationRole.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T04:52:16.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-04T04:52:16.224Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Data\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationUser.cs",
@@ -193,12 +208,11 @@
               "RelativeToolTip": "IdentityServer\\Data\\ApplicationUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T05:10:02.389Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T05:10:02.389Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "DatabaseProvisioningService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\DatabaseProvisioningService.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\DatabaseProvisioningService.cs",
@@ -206,12 +220,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\DatabaseProvisioningService.cs",
               "ViewState": "AgIAAHMAAAAAAAAAAAAowIsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-24T07:00:32.953Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T07:00:32.953Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationDbContext.cs",
@@ -219,12 +232,11 @@
               "RelativeToolTip": "IdentityServer\\Data\\ApplicationDbContext.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAAowEEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:26:15.669Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T06:26:15.669Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "CustomProfileService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\CustomProfileService.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\CustomProfileService.cs",
@@ -232,12 +244,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\CustomProfileService.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAkwFsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T03:38:31.964Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-10T03:38:31.964Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "TenantService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\TenantService.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\TenantService.cs",
@@ -245,12 +256,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\TenantService.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAkwD4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T05:46:34.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T05:46:34.31Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "AdminController.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Controllers\\AdminController.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Controllers\\AdminController.cs",
@@ -258,12 +268,11 @@
               "RelativeToolTip": "IdentityServer\\Controllers\\AdminController.cs",
               "ViewState": "AgIAAPEAAAAAAAAAAAAwwAMBAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T05:33:24.413Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-11T05:33:24.413Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "TenantManagementService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\TenantManagementService.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\TenantManagementService.cs",
@@ -271,12 +280,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\TenantManagementService.cs",
               "ViewState": "AgIAAGIBAAAAAAAAAAAowHoBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-16T08:47:15.915Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-16T08:47:15.915Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Program.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Program.cs",
@@ -284,12 +292,11 @@
               "RelativeToolTip": "IdentityServer\\Program.cs",
               "ViewState": "AgIAAD4AAAAAAAAAAAAowFQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T04:52:58.721Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T04:52:58.721Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "UserManagementService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\UserManagementService.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\UserManagementService.cs",
@@ -297,12 +304,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\UserManagementService.cs",
               "ViewState": "AgIAAJwAAAAAAAAAAAAowKcAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T05:07:23.002Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-31T05:07:23.002Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "TenantService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Services\\TenantService.cs",
               "RelativeDocumentMoniker": "BffServer\\Services\\TenantService.cs",
@@ -310,12 +316,11 @@
               "RelativeToolTip": "BffServer\\Services\\TenantService.cs",
               "ViewState": "AgIAAEwAAAAAAAAAAAAowFoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T08:45:40.491Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T08:45:40.491Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Program.cs",
               "RelativeDocumentMoniker": "BffServer\\Program.cs",
@@ -323,12 +328,11 @@
               "RelativeToolTip": "BffServer\\Program.cs",
               "ViewState": "AgIAAF8BAAAAAAAAAAAYwHwBAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T08:02:48.79Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-10T08:02:48.79Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "TenantMiddleware.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Middleware\\TenantMiddleware.cs",
               "RelativeDocumentMoniker": "BffServer\\Middleware\\TenantMiddleware.cs",
@@ -336,12 +340,11 @@
               "RelativeToolTip": "BffServer\\Middleware\\TenantMiddleware.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T08:27:23.571Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T08:27:23.571Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "TenantAwareBackchannelHandler.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Handlers\\TenantAwareBackchannelHandler.cs",
               "RelativeDocumentMoniker": "BffServer\\Handlers\\TenantAwareBackchannelHandler.cs",
@@ -349,12 +352,11 @@
               "RelativeToolTip": "BffServer\\Handlers\\TenantAwareBackchannelHandler.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAQwDoAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T11:19:35.908Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T11:19:35.908Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "AdminController.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Controllers\\AdminController.cs",
               "RelativeDocumentMoniker": "BffServer\\Controllers\\AdminController.cs",
@@ -362,12 +364,11 @@
               "RelativeToolTip": "BffServer\\Controllers\\AdminController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAMgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T05:19:31.206Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-11T05:19:31.206Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "BffDbContext.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Data\\BffDbContext.cs",
               "RelativeDocumentMoniker": "BffServer\\Data\\BffDbContext.cs",
@@ -375,12 +376,11 @@
               "RelativeToolTip": "BffServer\\Data\\BffDbContext.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T08:27:37.768Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T08:27:37.768Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Tenant.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Models\\Tenant.cs",
               "RelativeDocumentMoniker": "BffServer\\Models\\Tenant.cs",
@@ -388,12 +388,11 @@
               "RelativeToolTip": "BffServer\\Models\\Tenant.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T08:46:35.923Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T08:46:35.923Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\appsettings.Development.json",
               "RelativeDocumentMoniker": "BffServer\\appsettings.Development.json",
@@ -401,12 +400,11 @@
               "RelativeToolTip": "BffServer\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-30T08:25:22.127Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T08:25:22.127Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\appsettings.json",
               "RelativeDocumentMoniker": "BffServer\\appsettings.json",
@@ -414,12 +412,11 @@
               "RelativeToolTip": "BffServer\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-24T06:17:53.977Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T06:17:53.977Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "TenantConnectionResolver.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\TenantConnectionResolver.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\TenantConnectionResolver.cs",
@@ -427,12 +424,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\TenantConnectionResolver.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAowCMAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:26:04.733Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T06:26:04.733Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "TenantMiddleware.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Middleware\\TenantMiddleware.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Middleware\\TenantMiddleware.cs",
@@ -440,12 +436,11 @@
               "RelativeToolTip": "IdentityServer\\Middleware\\TenantMiddleware.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAowD0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T07:14:15.388Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T07:14:15.388Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Controllers\\AccountController.cs",
@@ -453,12 +448,11 @@
               "RelativeToolTip": "IdentityServer\\Controllers\\AccountController.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAxwOABAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:54:55.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T06:54:55.31Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "RoleSeedingService.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Services\\RoleSeedingService.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Services\\RoleSeedingService.cs",
@@ -466,12 +460,11 @@
               "RelativeToolTip": "IdentityServer\\Services\\RoleSeedingService.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAQwFcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T06:31:11.595Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-30T06:31:11.595Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\appsettings.json",
               "RelativeDocumentMoniker": "IdentityServer\\appsettings.json",
@@ -483,7 +476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "BffServer.http",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\BffServer.http",
               "RelativeDocumentMoniker": "BffServer\\BffServer.http",
@@ -495,7 +488,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "ApiController.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Controllers\\ApiController.cs",
               "RelativeDocumentMoniker": "BffServer\\Controllers\\ApiController.cs",
@@ -507,7 +500,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "Config.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Config.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Config.cs",
@@ -519,7 +512,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "SeedData.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\SeedData.cs",
               "RelativeDocumentMoniker": "IdentityServer\\SeedData.cs",
@@ -531,7 +524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "20251105055541_InitialCreate.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Migrations\\20251105055541_InitialCreate.cs",
@@ -543,7 +536,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "BffServer\\Models\\ErrorViewModel.cs",
@@ -555,7 +548,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\ClientApp\\Program.cs",
               "RelativeDocumentMoniker": "ClientApp\\Program.cs",

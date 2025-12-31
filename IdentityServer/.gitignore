@@ -1,6 +1,183 @@
-# User-specific configuration
-appsettings.Development.json
-appsettings.Local.json
+# ========================
+# Visual Studio
+# ========================
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.DotSettings.user
 
-# User secrets
-secrets.json
+# ========================
+# Build Outputs (All Projects)
+# ========================
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+**/publish/
+
+# Specifically for your projects
+IdentityServer/bin/
+IdentityServer/obj/
+BffServer/bin/
+BffServer/obj/
+ClientApp/bin/
+ClientApp/obj/
+
+# ========================
+# React / Node.js
+# ========================
+**/node_modules/
+**/build/
+**/dist/
+
+# Specifically for react-client
+react-client/node_modules/
+react-client/build/
+react-client/.env.local
+react-client/.env.development.local
+react-client/.env.test.local
+react-client/.env.production.local
+
+# Package lock files (optional - keep if you want version locking)
+# package-lock.json
+# yarn.lock
+
+# ========================
+# Environment & Config Files
+# ========================
+**/appsettings.Development.json
+**/appsettings.Production.json
+**/appsettings.Local.json
+**/.env
+**/.env.local
+
+# Keep template config
+!**/appsettings.json
+
+# ========================
+# NuGet
+# ========================
+*.nupkg
+*.snupkg
+**/packages/
+!**/packages/build/
+
+# ========================
+# Database Files
+# ========================
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+*.bak
+
+# ========================
+# SSL Certificates & Keys
+# ========================
+**/keys/*.pfx
+**/keys/*.key
+**/keys/*.pem
+**/tempkey.jwk
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+*.cer
+
+# But keep the keys folder structure
+!**/keys/.gitkeep
+
+# ========================
+# Logs
+# ========================
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# Testing
+# ========================
+*.trx
+*.coverage
+*.coveragexml
+TestResults/
+
+# ========================
+# User Secrets
+# ========================
+**/secrets.json
+
+# ========================
+# ReSharper
+# ========================
+_ReSharper*/
+*.DotSettings.user
+*.DotSettings
+
+# ========================
+# Rider
+# ========================
+.idea/
+*.sln.iml
+
+# ========================
+# Windows
+# ========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ========================
+# Temporary Files
+# ========================
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# ========================
+# React Production Build
+# ========================
+react-client/build/
+ClientApp/build/
+
+# ========================
+# Publish Profiles
+# ========================
+**/PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# ========================
+# Migrations (Optional - Comment out if you want to ignore)
+# ========================
+# **/Migrations/*.cs
+# !**/Migrations/*_InitialCreate.cs
+
+# ========================
+# Project Specific
+# ========================
+# Connection strings with sensitive data
+**/connectionstrings.json
+
+# Local development databases
+localdb/
