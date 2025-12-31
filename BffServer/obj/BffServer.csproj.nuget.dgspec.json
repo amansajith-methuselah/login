@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\BffServer.csproj": {}
+    "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\BffServer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\BffServer.csproj": {
+    "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\BffServer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\BffServer.csproj",
+        "projectUniqueName": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\BffServer.csproj",
         "projectName": "BffServer",
-        "projectPath": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\BffServer.csproj",
-        "packagesPath": "C:\\Users\\Anu Jayaram\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Anu Jayaram\\Desktop\\demo1\\BffServer\\obj\\",
+        "projectPath": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\BffServer.csproj",
+        "packagesPath": "C:\\Users\\tuner\\.nuget\\packages\\",
+        "outputPath": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\BffServer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Anu Jayaram\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\tuner\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -98,7 +98,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

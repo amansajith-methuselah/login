@@ -25,7 +25,11 @@ public class TenantMiddleware
         if (domain.Equals("admin", StringComparison.OrdinalIgnoreCase))
         {
             tenantService.SetCurrentTenant("admin");
-            tenantService.SetCurrentDomain("admin.localhost"); // ✅ Store FULL domain
+            tenantService.SetCurrentDomain("admin.localhost");
+
+            // ✅ CRITICAL: Set in HttpContext.Items for ApplicationDbContext
+            context.Items["TenantId"] = "admin";
+
             _logger.LogInformation("IdentityServer resolved ADMIN portal");
             await _next(context);
             return;
@@ -48,7 +52,11 @@ public class TenantMiddleware
         if (tenant != null)
         {
             tenantService.SetCurrentTenant(tenant.TenantId);
-            tenantService.SetCurrentDomain(tenant.Domain); // ✅ Store FULL domain from database
+            tenantService.SetCurrentDomain(tenant.Domain);
+
+            // ✅ CRITICAL: Set in HttpContext.Items for ApplicationDbContext to use
+            context.Items["TenantId"] = tenant.TenantId;
+
             _logger.LogInformation("Resolved tenant: {TenantId} with domain: {Domain}", tenant.TenantId, tenant.Domain);
         }
         else

@@ -49,6 +49,24 @@ function AdminDashboard({ user, onLogout }) {
     loadTenants();
   };
 
+  // ✅ NEW: Delete tenant handler
+  const handleDeleteTenant = async (tenantId, tenantName) => {
+    try {
+      setLoading(true);
+      await adminService.deleteTenant(tenantId);
+      
+      // Show success message
+      alert(`Tenant "${tenantName}" deleted successfully`);
+      
+      // Reload tenant list
+      await loadTenants();
+    } catch (err) {
+      console.error('Error deleting tenant:', err);
+      alert(`Failed to delete tenant: ${err.message || 'Unknown error'}`);
+      setLoading(false);
+    }
+  };
+
   return (
     <div style={styles.container}>
       {/* Header */}
@@ -98,6 +116,7 @@ function AdminDashboard({ user, onLogout }) {
             tenants={tenants}
             onCreateTenant={handleCreateTenant}
             onViewTenant={handleViewTenant}
+            onDeleteTenant={handleDeleteTenant}
           />
         )}
 

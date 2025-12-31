@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using IdentityServer.Data;
 using Duende.IdentityServer.EntityFramework.DbContexts;
-using Client = Duende.IdentityServer.EntityFramework.Entities.Client;  // ✅ Resolve ambiguity
+using Client = Duende.IdentityServer.EntityFramework.Entities.Client;
 using ClientSecret = Duende.IdentityServer.EntityFramework.Entities.ClientSecret;
 using ClientGrantType = Duende.IdentityServer.EntityFramework.Entities.ClientGrantType;
 using ClientRedirectUri = Duende.IdentityServer.EntityFramework.Entities.ClientRedirectUri;
@@ -16,17 +16,20 @@ public class TenantManagementService : ITenantManagementService
     private readonly ApplicationDbContext _context;
     private readonly ConfigurationDbContext _configContext;
     private readonly IDatabaseProvisioningService _dbProvisioningService;
+    private readonly IConfiguration _configuration;
     private readonly ILogger<TenantManagementService> _logger;
 
     public TenantManagementService(
         ApplicationDbContext context,
         ConfigurationDbContext configContext,
         IDatabaseProvisioningService dbProvisioningService,
+        IConfiguration configuration,
         ILogger<TenantManagementService> logger)
     {
         _context = context;
         _configContext = configContext;
         _dbProvisioningService = dbProvisioningService;
+        _configuration = configuration;
         _logger = logger;
     }
 
@@ -210,7 +213,7 @@ public class TenantManagementService : ITenantManagementService
             });
 
             // Add scopes
-            var scopes = new[] { "openid", "profile", "email", "phone", "custom.profile","roles", "api1", "offline_access" };
+            var scopes = new[] { "openid", "profile", "email", "phone", "custom.profile", "roles", "api1", "offline_access" };
             foreach (var scope in scopes)
             {
                 _configContext.Set<ClientScope>().Add(new ClientScope
@@ -282,8 +285,8 @@ public class TenantManagementService : ITenantManagementService
                 return (false, "Tenant not found");
             }
 
-            // Check if tenant has users
-            var userCount = await _context.Users.CountAsync(u => u.TenantId == tenantId);
+            // ✅ FIXED: Check user count in correct database
+            var userCount = await GetTenantUserCountAsync(tenantId);
             if (userCount > 0)
             {
                 return (false, $"Cannot delete tenant with {userCount} users. Delete users first.");
@@ -324,8 +327,53 @@ public class TenantManagementService : ITenantManagementService
             .FirstOrDefaultAsync(t => t.TenantId == tenantId);
     }
 
+    // ✅ FIXED: Query correct database based on tenant configuration
     public async Task<int> GetTenantUserCountAsync(string tenantId)
     {
-        return await _context.Users.CountAsync(u => u.TenantId == tenantId);
+        try
+        {
+            // 1. Get tenant configuration from shared database
+            var tenant = await _context.Tenants
+                .FirstOrDefaultAsync(t => t.TenantId == tenantId);
+
+            if (tenant == null)
+            {
+                _logger.LogWarning("Tenant {TenantId} not found for user count", tenantId);
+                return 0;
+            }
+
+            // 2. Determine which database to query
+            string connectionString;
+            if (tenant.DatabaseMode == "Dedicated" && !string.IsNullOrEmpty(tenant.ConnectionString))
+            {
+                connectionString = tenant.ConnectionString;
+                _logger.LogInformation("Counting users in DEDICATED database for tenant {TenantId}", tenantId);
+            }
+            else
+            {
+                connectionString = _configuration.GetConnectionString("DefaultConnection")!;
+                _logger.LogInformation("Counting users in SHARED database for tenant {TenantId}", tenantId);
+            }
+
+            // 3. Create DbContext with correct connection
+            var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
+            optionsBuilder.UseSqlServer(connectionString);
+
+            using var tenantDbContext = new ApplicationDbContext(optionsBuilder.Options);
+
+            // 4. Count users from correct database
+            var count = await tenantDbContext.Users
+                .CountAsync(u => u.TenantId == tenantId);
+
+            _logger.LogInformation("Found {Count} users for tenant {TenantId} in {DatabaseMode} database",
+                count, tenantId, tenant.DatabaseMode);
+
+            return count;
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "Error counting users for tenant {TenantId}", tenantId);
+            return 0;
+        }
     }
 }

@@ -1,11 +1,11 @@
 ﻿using IdentityServer;
 using IdentityServer.Data;
+using IdentityServer.Middleware;
+using IdentityServer.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Duende.IdentityServer.EntityFramework.DbContexts;
-using Duende.IdentityServer.EntityFramework.Mappers;
-using IdentityServer.Services;
-using IdentityServer.Middleware;
+using Duende.IdentityServer.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -20,24 +20,20 @@ builder.Services.AddSingleton(appSettings);
 builder.Logging.AddFilter("Duende.IdentityServer.Validation.EndSessionRequestValidator", LogLevel.Debug);
 builder.Logging.AddFilter("Duende.IdentityServer.Endpoints.EndSessionEndpoint", LogLevel.Debug);
 
-// ============ ADD THIS BLOCK ============
 // Configure Kestrel to listen on all interfaces for multi-tenant subdomain support
 builder.WebHost.ConfigureKestrel(serverOptions =>
 {
-    //serverOptions.ListenAnyIP(7140); // HTTP - listens on all interfaces
-    // If you need HTTPS, add:
     serverOptions.ListenAnyIP(7140, listenOptions =>
     {
-         listenOptions.UseHttps();
+        listenOptions.UseHttps();
     });
 });
-// ============ END BLOCK ============
 
 // Add MVC services (instead of just RazorPages)
 builder.Services.AddControllersWithViews()
     .AddJsonOptions(options =>
     {
-        options.JsonSerializerOptions.PropertyNameCaseInsensitive = true;  // ✅ Added
+        options.JsonSerializerOptions.PropertyNameCaseInsensitive = true;
         options.JsonSerializerOptions.ReferenceHandler = System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles;
     });
 
@@ -76,17 +72,38 @@ builder.Services.AddCors(options =>
         .AllowCredentials();
     });
 });
-// ✅ Add this - Enable API explorer for controllers
+
+// Add authorization with AdminOnly policy
+builder.Services.AddAuthorization(options =>
+{
+    options.AddPolicy("AdminOnly", policy =>
+    {
+        policy.RequireAuthenticatedUser();
+        policy.RequireRole("Admin"); // Requires "Admin" role
+    });
+});
+
+// Enable API explorer for controllers
 builder.Services.AddEndpointsApiExplorer();
-//Add HTTPContextAccessor for tenant resolution
+
+// Add HTTPContextAccessor for tenant resolution
 builder.Services.AddHttpContextAccessor();
+
+// ✅ Register TenantConnectionResolver
+builder.Services.AddScoped<ITenantConnectionResolver, TenantConnectionResolver>();
+
+// ✅ Register custom factory
+builder.Services.AddScoped<ApplicationDbContextFactory>();
+
+// ✅ Use TRANSIENT so a NEW DbContext is created EVERY time it's requested
+builder.Services.AddTransient<ApplicationDbContext>(provider =>
+{
+    var factory = provider.GetRequiredService<ApplicationDbContextFactory>();
+    return factory.CreateDbContext();
+});
 
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
-
-// Add DbContext
-builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseSqlServer(connectionString));
 
 // Configure cookie settings
 builder.Services.ConfigureApplicationCookie(options =>
@@ -124,8 +141,10 @@ builder.Services.AddIdentity<ApplicationUser, ApplicationRole>(options =>
     .AddEntityFrameworkStores<ApplicationDbContext>()
     .AddDefaultTokenProviders();
 
-// Add IdentityServer
-// Add IdentityServer
+// Register RoleSeedingService
+builder.Services.AddScoped<RoleSeedingService>();
+
+// Add IdentityServer with CustomProfileService properly registered
 builder.Services.AddIdentityServer(options =>
 {
     options.IssuerUri = null;
@@ -133,7 +152,6 @@ builder.Services.AddIdentityServer(options =>
     options.Events.RaiseInformationEvents = true;
     options.Events.RaiseFailureEvents = true;
     options.Events.RaiseSuccessEvents = true;
-
     options.Authentication.CookieLifetime = TimeSpan.FromHours(2);
     options.Authentication.CookieSlidingExpiration = true;
 })
@@ -148,13 +166,13 @@ builder.Services.AddIdentityServer(options =>
             sql => sql.MigrationsAssembly(typeof(Program).Assembly.FullName));
     })
     .AddAspNetIdentity<ApplicationUser>()
-    .AddProfileService<CustomProfileService>();  
-//Register services
+    .AddProfileService<CustomProfileService>();
+
+// Register services
 builder.Services.AddScoped<ITenantService, TenantService>();
 builder.Services.AddScoped<IDatabaseProvisioningService, DatabaseProvisioningService>();
 builder.Services.AddScoped<ITenantManagementService, TenantManagementService>();
 builder.Services.AddScoped<IUserManagementService, UserManagementService>();
-
 
 var app = builder.Build();
 
@@ -170,13 +188,12 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 app.UseStaticFiles();
-
 app.UseRouting();
-
 app.UseMiddleware<TenantMiddleware>();
 app.UseCors("AllowReactApps");
 app.UseIdentityServer();
 app.UseAuthorization();
+
 app.MapControllers();
 app.MapDefaultControllerRoute();
 
@@ -184,5 +201,24 @@ app.MapDefaultControllerRoute();
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
+
+// Seed roles for existing tenants on startup
+using (var scope = app.Services.CreateScope())
+{
+    var roleSeedingService = scope.ServiceProvider.GetRequiredService<RoleSeedingService>();
+    var logger = scope.ServiceProvider.GetRequiredService<ILogger<Program>>();
+
+    try
+    {
+        logger.LogInformation("Starting role seeding...");
+        await roleSeedingService.SeedRolesForAllTenantsAsync();
+        logger.LogInformation("Role seeding completed successfully");
+    }
+    catch (Exception ex)
+    {
+        logger.LogError(ex, "Error during role seeding");
+        // Don't throw - allow app to start even if seeding fails
+    }
+}
 
 app.Run();

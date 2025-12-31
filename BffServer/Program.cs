@@ -1,11 +1,9 @@
 ﻿using BffServer.Middleware;
 using BffServer.Services;
+using BffServer.Handlers;
 using Duende.AccessTokenManagement.OpenIdConnect;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.EntityFrameworkCore;
-using System;
-using Yarp.ReverseProxy.Utilities;
-using static System.Net.Mime.MediaTypeNames;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -34,6 +32,9 @@ builder.Services.AddControllersWithViews();
 // Add HttpContextAccessor and Tenant Service for multi-tenancy
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ITenantService, TenantService>();
+
+// ✅ Register the TenantAwareBackchannelHandler
+builder.Services.AddTransient<TenantAwareBackchannelHandler>();
 
 // Add session support
 builder.Services.AddDistributedMemoryCache();
@@ -98,6 +99,9 @@ builder.Services.AddAuthentication(options =>
     // Set callback paths
     options.CallbackPath = "/signin-oidc";
     options.SignedOutCallbackPath = "/signout-callback-oidc";
+
+    // ✅ CRITICAL: Use custom backchannel handler for tenant-aware requests
+    options.BackchannelHttpHandler = builder.Services.BuildServiceProvider().GetRequiredService<TenantAwareBackchannelHandler>();
 
     // DYNAMIC TENANT CONFIGURATION
     options.Events.OnRedirectToIdentityProvider = context =>
@@ -181,13 +185,16 @@ builder.Services.AddAuthentication(options =>
                 context.Options.ClientId = tenantClientId;
                 context.Options.ClientSecret = "secret";
 
-                // DON'T reset Configuration - just update validation parameters
+                // ✅ CRITICAL: Force configuration reload with new Authority
+                context.Options.Configuration = null;
+
+                // Update validation parameters
                 context.Options.TokenValidationParameters.ValidAudience = tenantClientId;
                 context.Options.TokenValidationParameters.ValidIssuer = tenantAuthority;
 
                 var logger = httpContext.RequestServices.GetRequiredService<ILogger<Program>>();
-                logger.LogInformation("BFF MessageReceived: Updated validation for tenant {TenantId}, ClientId: {ClientId}, Issuer: {Issuer}",
-                    tenantId, tenantClientId, tenantAuthority);
+                logger.LogInformation("BFF MessageReceived: Updated Authority to {Authority} and cleared Configuration for tenant {TenantId}",
+                    tenantAuthority, tenantId);
             }
         }
 
@@ -231,7 +238,6 @@ builder.Services.AddAuthentication(options =>
 
         return Task.CompletedTask;
     };
-
 });
 
 // Add BFF services

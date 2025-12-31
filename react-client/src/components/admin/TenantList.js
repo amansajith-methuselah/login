@@ -1,6 +1,24 @@
 import React from 'react';
 
-function TenantList({ tenants, onCreateTenant, onViewTenant }) {
+function TenantList({ tenants, onCreateTenant, onViewTenant, onDeleteTenant }) {
+  const handleDelete = (tenant) => {
+    if (tenant.userCount > 0) {
+      alert(`Cannot delete tenant "${tenant.name}" because it has ${tenant.userCount} user(s). Please delete all users first.`);
+      return;
+    }
+
+    if (tenant.domain.includes('admin')) {
+      alert('Cannot delete admin tenant');
+      return;
+    }
+
+    const confirmMessage = `Are you sure you want to delete tenant "${tenant.name}"?\n\nDomain: ${tenant.domain}\nThis action cannot be undone.`;
+    
+    if (window.confirm(confirmMessage)) {
+      onDeleteTenant(tenant.tenantId, tenant.name);
+    }
+  };
+
   return (
     <div style={styles.container}>
       <div style={styles.headerRow}>
@@ -41,12 +59,31 @@ function TenantList({ tenants, onCreateTenant, onViewTenant }) {
                   </span>
                 </td>
                 <td style={styles.td}>
-                  <button
-                    onClick={() => onViewTenant(tenant)}
-                    style={styles.viewButton}
-                  >
-                    View Details
-                  </button>
+                  <div style={styles.actionButtons}>
+                    <button
+                      onClick={() => onViewTenant(tenant)}
+                      style={styles.viewButton}
+                    >
+                      View Details
+                    </button>
+                    <button
+                      onClick={() => handleDelete(tenant)}
+                      style={{
+                        ...styles.deleteButton,
+                        ...(tenant.userCount > 0 || tenant.domain.includes('admin') ? styles.deleteButtonDisabled : {})
+                      }}
+                      disabled={tenant.userCount > 0 || tenant.domain.includes('admin')}
+                      title={
+                        tenant.domain.includes('admin') 
+                          ? 'Cannot delete admin tenant'
+                          : tenant.userCount > 0 
+                          ? `Cannot delete tenant with ${tenant.userCount} user(s)`
+                          : 'Delete tenant'
+                      }
+                    >
+                      Delete
+                    </button>
+                  </div>
                 </td>
               </tr>
             ))}
@@ -138,6 +175,10 @@ const styles = {
     fontSize: '12px',
     fontWeight: 'bold',
   },
+  actionButtons: {
+    display: 'flex',
+    gap: '8px',
+  },
   viewButton: {
     padding: '6px 12px',
     backgroundColor: '#007bff',
@@ -146,6 +187,20 @@ const styles = {
     borderRadius: '4px',
     cursor: 'pointer',
     fontSize: '14px',
+  },
+  deleteButton: {
+    padding: '6px 12px',
+    backgroundColor: '#dc3545',
+    color: 'white',
+    border: 'none',
+    borderRadius: '4px',
+    cursor: 'pointer',
+    fontSize: '14px',
+  },
+  deleteButtonDisabled: {
+    backgroundColor: '#cccccc',
+    cursor: 'not-allowed',
+    opacity: 0.6,
   },
 };
 

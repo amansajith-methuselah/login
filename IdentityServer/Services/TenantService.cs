@@ -8,14 +8,17 @@ public class TenantService : ITenantService
     private string? _currentTenantId;
     private string? _currentDomain;
     private readonly IServiceProvider _serviceProvider;
+    private readonly IConfiguration _configuration;
 
-    public TenantService(IServiceProvider serviceProvider)
+    public TenantService(
+        IServiceProvider serviceProvider,
+        IConfiguration configuration)
     {
         _serviceProvider = serviceProvider;
+        _configuration = configuration;
     }
 
     public string? GetCurrentTenantId() => _currentTenantId;
-
     public string? GetCurrentDomain() => _currentDomain;
 
     public void SetCurrentTenant(string tenantId)
@@ -28,24 +31,32 @@ public class TenantService : ITenantService
         _currentDomain = domain;
     }
 
+    // ✅ FIXED: Always query Tenants table from SHARED database
     public async Task<Tenant?> GetTenantByIdAsync(string tenantId)
     {
-        using var scope = _serviceProvider.CreateScope();
-        var dbContext = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+        // Create DbContext with SHARED database connection
+        var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
+        optionsBuilder.UseSqlServer(_configuration.GetConnectionString("DefaultConnection"));
 
-        return await dbContext.Tenants
+        using var sharedDbContext = new ApplicationDbContext(optionsBuilder.Options);
+
+        return await sharedDbContext.Tenants
             .Where(t => t.TenantId == tenantId && t.IsActive)
             .FirstOrDefaultAsync();
     }
 
+    // ✅ FIXED: Always query Tenants table from SHARED database
     public async Task<Tenant?> GetTenantByDomainAsync(string domain)
     {
-        using var scope = _serviceProvider.CreateScope();
-        var dbContext = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+        // Create DbContext with SHARED database connection
+        var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
+        optionsBuilder.UseSqlServer(_configuration.GetConnectionString("DefaultConnection"));
+
+        using var sharedDbContext = new ApplicationDbContext(optionsBuilder.Options);
 
         var normalizedDomain = domain.ToLowerInvariant();
 
-        return await dbContext.Tenants
+        return await sharedDbContext.Tenants
             .Where(t => t.Domain.ToLower() == normalizedDomain && t.IsActive)
             .FirstOrDefaultAsync();
     }
