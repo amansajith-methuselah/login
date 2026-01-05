@@ -156,7 +156,7 @@
               "RelativeDocumentMoniker": "IdentityServer\\.gitignore",
               "ToolTip": "C:\\Project\\du\\DuendeIdentityServer\\IdentityServer\\IdentityServer\\.gitignore",
               "RelativeToolTip": "IdentityServer\\.gitignore",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAgwLgAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-12-31T07:05:54.127Z",
               "EditorCaption": ""
@@ -231,8 +231,7 @@
               "RelativeToolTip": "BffServer\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-24T06:17:53.977Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-24T06:17:53.977Z"
             },
             {
               "$type": "Document",
